@@ -79,6 +79,7 @@
               {{ cryptpad_container_network }}
           register: cryptpad_network_deletion_result
           changed_when: cryptpad_container_network in cryptpad_network_deletion_result.stdout
+          failed_when: cryptpad_network_deletion_result.rc != 0 and 'not found' not in cryptpad_network_deletion_result.stderr
 
 - name: Check existence of CryptPad local customization data path
   ansible.builtin.stat:
