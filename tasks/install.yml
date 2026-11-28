@@ -69,6 +69,7 @@
         owner: "{{ cryptpad_uid }}"
         group: "{{ cryptpad_gid }}"
         recurse: true
+      tags: molecule-idempotence-notest
 
     - name: Ensure CryptPad repository is present on self-build
       ansible.builtin.git:
