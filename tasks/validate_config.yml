@@ -25,6 +25,8 @@
     - { "old": "cryptpad_log_level", "new": "cryptpad_config_log_level" }
     - { "old": "cryptpad_default_storage_limit", "new": "cryptpad_config_maximum_upload_size" }
     - { "old": "cryptpad_container_image_force_pull", "new": "<removed> (the new community.docker.docker_image_pull module handles this natively)" }
+    - { "old": "cryptpad_http_header_xss_protection", "new": "<removed> (deprecated; use cryptpad_http_header_content_security_policy instead)" }
+    - { "old": "cryptpad_floc_optout_enabled", "new": "<removed> (FLoC opt-out setting is obsolete)" }
 
 - name: Fail if required CryptPad settings not defined
   ansible.builtin.fail:
