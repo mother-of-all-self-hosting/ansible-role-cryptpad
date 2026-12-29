@@ -59,6 +59,8 @@
       loop:
         - "{{ cryptpad_base_path }}/env"
         - "{{ cryptpad_base_path }}/labels"
+        - "{{ cryptpad_base_path }}/config.js"
+        - "{{ cryptpad_base_path }}/infra.js"
         - "{{ devture_systemd_docker_base_systemd_path }}/{{ cryptpad_identifier }}.service"
 
 - name: Determine whether CryptPad container is stale
